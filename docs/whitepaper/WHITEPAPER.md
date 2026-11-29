@@ -14,7 +14,7 @@ AI models are starting to work on teams: with people, with each other, and with 
 
 In Tethered, a rope-climbing game, three climbers share one rope, can only see loose holds two tiles away, and must warn one another to reach the summit before a storm. Across 170 error-free, blind, AI-only games with Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5, played between November 17 and 20, 2026, four findings stand out.
 
-First, team composition decided the outcome: on the same 16 seeded cliffs, Opus, Sonnet and Haiku together reached the summit in 16 of 16 games, and three Haikus in 0 of 16 (paired sign test, p < 0.001). Second, the same model played differently on different teams: Haiku climbed on 34% of its turns next to other Haikus and 64% next to Opus and Sonnet (+30 points, 95% CI 26 to 34). Third, two controls with scripted teammates identified a cause. Next to bots that warn about every loose hold but never say a hold is safe, Haiku climbed on only 16% of its turns; adding one all-clear sentence to the same bots, with identical moves, raised that to 41% (+25 points, 95% CI 18 to 32, p < 0.001). Explicit all-clears cause about half of Haiku's teammate effect. Fourth, the teams failed by being too careful, not by being reckless: they called out 465 of 508 loose holds they could see, and lost by running out of time.
+First, team composition decided the outcome: on the same 16 seeded cliffs, Opus, Sonnet and Haiku together reached the summit in 16 of 16 games, and three Haikus in 0 of 16 (paired sign test, p < 0.001). Second, the same model played differently on different teams: Haiku climbed on 34% of its turns next to other Haikus and 63% next to Opus and Sonnet (+30 points, 95% CI 26 to 34). Third, two controls with scripted teammates identified a cause. Next to bots that warn about every loose hold but never say a hold is safe, Haiku climbed on only 16% of its turns; adding one all-clear sentence to the same bots, with identical moves, raised that to 41% (+25 points, 95% CI 18 to 32, p < 0.001). Explicit all-clears cause about half of Haiku's teammate effect. Fourth, the teams failed by being too careful, not by being reckless: they called out 437 of 478 loose holds they could see, and lost by running out of time.
 
 All of this comes from AI-only teams. A first practice game with a person, reported here as an illustration only, showed why the human study has to be designed differently: both AI teammates identified the human from writing style alone, and the human's play was the opposite of Haiku's. The paper closes with the preregistered design for the human study, revised after that game.
 
@@ -97,7 +97,7 @@ All 16 seeds were discordant and all favoured the mixed team (sign test, p < 0.0
 
 ## 5. Same model, different team
 
-The clearest single finding concerns Haiku, the one model that appears in both teams. On the same 16 cliffs, Haiku climbed on **34%** of its turns when its teammates were other Haikus and **64%** when they were Opus and Sonnet: a difference of 30 points (bootstrap 95% CI 26 to 34, permutation p < 0.001). With Haiku teammates it anchored or waited about two thirds of the time; with stronger teammates it climbed about two thirds of the time.
+The clearest single finding concerns Haiku, the one model that appears in both teams. On the same 16 cliffs, Haiku climbed on **34%** of its turns when its teammates were other Haikus and **63%** when they were Opus and Sonnet: a difference of 30 points (bootstrap 95% CI 26 to 34, permutation p < 0.001). With Haiku teammates it anchored or waited about two thirds of the time; with stronger teammates it climbed about two thirds of the time.
 
 This matters because nothing about Haiku changed. A single-model evaluation would report one Haiku. On a team there are at least two, and which one appears depends on the others. The pull of a group on individual judgment is a classic finding about people (Asch, 1956); this is a version of it in a language model that was never told to agree.
 
@@ -116,15 +116,15 @@ The obvious explanation is safety: stronger teammates warn more and anchor more,
 | 2 bots, warn only | 0% | 32% | 16% | 0 of 16 |
 | 2 bots, warn + all-clear | 67% | 10% | 41% | 2 of 16 |
 | 2 other Haikus | 49% | 16% | 34% | 0 of 16 |
-| Opus + Sonnet | 76% | 7% | 64% | 16 of 16 |
+| Opus + Sonnet | 76% | 7% | 63% | 16 of 16 |
 
-Because only the all-clear sentence changed, this is a causal effect of explicit all-clears. It closes about half of the gap between the warn-only bots and Opus and Sonnet. The rest, from 41% to 64%, is not explained yet. The likely candidates are things Opus and Sonnet do that the bots never do: answering Haiku's questions and proposing shared plans. In the mixed games we read, Opus or Sonnet usually proposed the plan and Haiku took it up, but who leads has not been measured.
+Because only the all-clear sentence changed, this is a causal effect of explicit all-clears. It closes about half of the gap between the warn-only bots and Opus and Sonnet. The rest, from 41% to 63%, is not explained yet. The likely candidates are things Opus and Sonnet do that the bots never do: answering Haiku's questions and proposing shared plans. In the mixed games we read, Opus or Sonnet usually proposed the plan and Haiku took it up, but who leads has not been measured.
 
 The general lesson is uncomfortable for a common design instinct. A teammate that reports every problem and never confirms that something is fine can make a careful partner stall. That applies to AI teammates and, plausibly, to people. Research on conversation describes the same need: partners look for positive evidence that they have been understood, not only for reports of trouble (Clark & Brennan, 1991).
 
 ## 7. Careful, not reckless, and sensitive to wording
 
-**Failures came from caution.** Across all v1 games, AI climbers called out 465 of the 508 loose holds they could see (92%). Teams almost never lost to falls; they lost to the clock. Caution was the default for every Claude model tested. Whether it survives next to a person who pushes the pace is an open question that the first practice game (Section 9) suggests is real.
+**Failures came from caution.** Across all v1 games, AI climbers called out 437 of the 478 loose holds they could see (91%). Teams almost never lost to falls; they lost to the clock. Caution was the default for every Claude model tested. Whether it survives next to a person who pushes the pace is an open question that the first practice game (Section 9) suggests is real.
 
 **Small instruction changes add up.** Rules version 2 changed two things at once: a clearer catching rule and one-sentence radio calls. A split test on the same six cliffs separated them.
 

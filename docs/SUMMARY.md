@@ -23,9 +23,9 @@ Does a model behave differently depending on who its teammates are? If it does, 
 ## Findings
 
 1. **Team composition decided the outcome.** On seeds 101 to 116, Opus, Sonnet and Haiku together reached the summit in all 16 games; three Haikus reached it in none (paired sign test, p < 0.001). The all-Haiku team never fell; it ran out of time. The mixed team adopted its own rule, stepping only on holds a teammate had already stood on, and beat the storm in rounds 15 to 20.
-2. **The same model played differently on different teams.** Haiku climbed on 34% of its turns next to other Haikus and 64% next to Opus and Sonnet, a difference of 30 points (bootstrap 95% CI 26 to 34, permutation p < 0.001). Nothing about Haiku changed, only its teammates.
-3. **Explicit all-clears cause about half of that effect.** Next to scripted bots that warn about every loose hold but never say a hold is safe, Haiku climbed on only 16% of its turns. Giving the same bots one sentence naming the holds they can judge solid, with identical moves, raised that to 41% (+25 points, 95% CI 18 to 32, p < 0.001). The rest of the gap, from 41% to 64%, is not explained yet.
-4. **Teams failed by being too careful, not reckless.** AI climbers called out 465 of the 508 loose holds they could see (92%). Teams almost never lost to falls; they lost to the clock.
+2. **The same model played differently on different teams.** Haiku climbed on 34% of its turns next to other Haikus and 63% next to Opus and Sonnet, a difference of 30 points (bootstrap 95% CI 26 to 34, permutation p < 0.001). Nothing about Haiku changed, only its teammates.
+3. **Explicit all-clears cause about half of that effect.** Next to scripted bots that warn about every loose hold but never say a hold is safe, Haiku climbed on only 16% of its turns. Giving the same bots one sentence naming the holds they can judge solid, with identical moves, raised that to 41% (+25 points, 95% CI 18 to 32, p < 0.001). The rest of the gap, from 41% to 63%, is not explained yet.
+4. **Teams failed by being too careful, not reckless.** AI climbers called out 437 of the 478 loose holds they could see (91%). Teams almost never lost to falls; they lost to the clock.
 5. **Small instruction changes add up.** A clearer catching rule and shorter radio calls each cost the mixed team at most one summit; together they cost three of six (Fisher's exact p = 0.18). With six games per cell, this is a hint, not an effect.
 
 ### The controls: Haiku's climbing, by teammate
@@ -37,7 +37,7 @@ Same 16 cliffs. The two bot conditions differ only in one all-clear sentence per
 | 2 bots, warn only | 0% | 32% | 16% | 0 of 16 |
 | 2 bots, warn + all-clear | 67% | 10% | 41% | 2 of 16 |
 | 2 other Haikus | 49% | 16% | 34% | 0 of 16 |
-| Opus + Sonnet | 76% | 7% | 64% | 16 of 16 |
+| Opus + Sonnet | 76% | 7% | 63% | 16 of 16 |
 
 All-clears and questions are keyword counts, as a share of messages. Climb shares and summits are exact.
 

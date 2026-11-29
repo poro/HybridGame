@@ -6,6 +6,10 @@ from math import comb
 G = sys.argv[1]
 S = [json.load(open(f)) for f in glob.glob(G + "/*.summary.json")]
 S = [s for s in S if s.get("clean", True) and s["compositionClass"] == "3AI"]
+# The mixed team's first Tethered game on seed 101 was replayed after the safety-filter fix;
+# the rerun (condition "memo-fix") is the one in the paired comparison, so drop the superseded game.
+SUPERSEDED = {"2026-11-17T21-39-05_75b7bc"}
+S = [s for s in S if s.get("sessionId") not in SUPERSEDED]
 def variant(s): return s.get("variant") or ("v%d" % s.get("rulesVersion", 1))
 def fisher(a, n1, b, n2):  # two-sided Fisher exact on 2x2
     K = a + b; N = n1 + n2

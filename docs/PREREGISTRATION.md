@@ -6,7 +6,7 @@ Status: **draft, not yet registered.** Register it (for example on OSF) before t
 
 In 138 error-free, blind AI-only games:
 - **Team mix:** in Tethered (rules v1), Opus + Sonnet + Haiku summited 16 of 16 games and three Haikus 0 of 16, on the same 16 seeded cliffs (sign test on paired seeds, p < 0.001).
-- **Teammate effect:** Haiku climbed on 34% of its turns with Haiku teammates and 64% with Opus and Sonnet (game-level means, difference +30 points, bootstrap 95% CI 26 to 34, permutation p < 0.001).
+- **Teammate effect:** Haiku climbed on 34% of its turns with Haiku teammates and 63% with Opus and Sonnet (game-level means, difference +30 points, bootstrap 95% CI 26 to 34, permutation p < 0.001).
 
 The question for this study is whether a **person's** play shifts with their AI teammates the same way Haiku's did.
 
@@ -42,7 +42,7 @@ Target **40 participants** (10 per cell). Haiku's effect was very large (+30 poi
 
 ## AI-only control (done 2026-11-20)
 
-Haiku + 2 scripted cooperative bots on the same 16 seeds (condition `haiku-bot-control`). The bots warn and anchor but never give an all-clear. Haiku climbed on 16% of its turns (vs 34% with Haikus, 64% with Opus and Sonnet) and the team never summited. Haiku's climbing tracks teammates' explicit all-clears, so for people:
+Haiku + 2 scripted cooperative bots on the same 16 seeds (condition `haiku-bot-control`). The bots warn and anchor but never give an all-clear. Haiku climbed on 16% of its turns (vs 34% with Haikus, 63% with Opus and Sonnet) and the team never summited. Haiku's climbing tracks teammates' explicit all-clears, so for people:
 
 - **Exploratory measure E1:** the share of the person's messages that give an all-clear (keyword count, as in `scripts/stats.py`), and how it relates to the AI teammates' climb share.
 - **Second control (done 2026-11-20):** the same bots plus an all-clear sentence (`bot:allclear`, condition `haiku-allclear-control`). Haiku's climbing rose from 16% to 41% (+25 points, 95% CI 18 to 32, p < 0.001). Explicit all-clears cause about half of the teammate effect.

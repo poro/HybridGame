@@ -157,19 +157,19 @@ pre { margin: 0; overflow-x: auto; background: var(--surface); border: 1px solid
         <p>On seeds 101 to 116, Opus, Sonnet and Haiku together reached the summit in all 16 games. Three Haikus reached it in none (paired sign test, p &lt; 0.001). The all-Haiku team never fell; it ran out of time. The mixed team adopted its own rule, stepping only on holds a teammate had already stood on, and beat the storm in rounds 15 to 20.</p></div>
       </div>
       <div class="finding">
-        <div class="stat">34% → 64%<small>Haiku's turns spent climbing</small></div>
+        <div class="stat">34% → 63%<small>Haiku's turns spent climbing</small></div>
         <div><h3>The same model played differently on different teams.</h3>
-        <p>Haiku climbed on 34% of its turns next to other Haikus and 64% next to Opus and Sonnet, a difference of 30 points (bootstrap 95% CI 26 to 34, permutation p &lt; 0.001). Nothing about Haiku changed, only its teammates.</p></div>
+        <p>Haiku climbed on 34% of its turns next to other Haikus and 63% next to Opus and Sonnet, a difference of 30 points (bootstrap 95% CI 26 to 34, permutation p &lt; 0.001). Nothing about Haiku changed, only its teammates.</p></div>
       </div>
       <div class="finding">
         <div class="stat">16% → 41%<small>one added sentence</small></div>
         <div><h3>Explicit all-clears cause about half of that effect.</h3>
-        <p>Next to scripted bots that warn about every loose hold but never say a hold is safe, Haiku climbed on only 16% of its turns. Giving the same bots one sentence naming the holds they can judge solid, with identical moves, raised that to 41% (+25 points, 95% CI 18 to 32, p &lt; 0.001). The rest of the gap, from 41% to 64%, is not explained yet.</p></div>
+        <p>Next to scripted bots that warn about every loose hold but never say a hold is safe, Haiku climbed on only 16% of its turns. Giving the same bots one sentence naming the holds they can judge solid, with identical moves, raised that to 41% (+25 points, 95% CI 18 to 32, p &lt; 0.001). The rest of the gap, from 41% to 63%, is not explained yet.</p></div>
       </div>
       <div class="finding">
-        <div class="stat">465 / 508<small>loose holds called out</small></div>
+        <div class="stat">437 / 478<small>loose holds called out</small></div>
         <div><h3>Teams failed by being too careful, not reckless.</h3>
-        <p>AI climbers called out 92% of the loose holds they could see. Teams almost never lost to falls; they lost to the clock.</p></div>
+        <p>AI climbers called out 91% of the loose holds they could see. Teams almost never lost to falls; they lost to the clock.</p></div>
       </div>
       <div class="finding">
         <div class="stat">6 → 3<small>summits of 6, two wording changes</small></div>
@@ -191,7 +191,7 @@ pre { margin: 0; overflow-x: auto; background: var(--surface); border: 1px solid
           <tr><td>2 bots, warn only</td><td class="n">0%</td><td class="n">32%</td><td class="n">16%</td><td class="n">0 of 16</td></tr>
           <tr><td>2 bots, warn + all-clear</td><td class="n">67%</td><td class="n">10%</td><td class="n">41%</td><td class="n">2 of 16</td></tr>
           <tr><td>2 other Haikus</td><td class="n">49%</td><td class="n">16%</td><td class="n">34%</td><td class="n">0 of 16</td></tr>
-          <tr><td>Opus + Sonnet</td><td class="n">76%</td><td class="n">7%</td><td class="n">64%</td><td class="n">16 of 16</td></tr>
+          <tr><td>Opus + Sonnet</td><td class="n">76%</td><td class="n">7%</td><td class="n">63%</td><td class="n">16 of 16</td></tr>
         </tbody>
       </table>
     </div>
@@ -277,7 +277,7 @@ npm run sim -- --game tethered --seats opus,sonnet,haiku --games 3</pre>
     ["2 bots, warn only", "never say a hold is safe", 16],
     ["2 bots, warn + all-clear", "same moves, one extra sentence", 41],
     ["2 other Haikus", "", 34],
-    ["Opus + Sonnet", "", 64]
+    ["Opus + Sonnet", "", 63]
   ];
   var html = rows.map(function (r) {
     return '<div class="row"><span class="who">' + r[0] + (r[1] ? ' <span>· ' + r[1] + '</span>' : '') + '</span>' +

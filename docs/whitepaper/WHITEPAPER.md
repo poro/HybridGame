@@ -197,7 +197,7 @@ Every game is seeded and logs its rules version, full chat, actions, model memos
 
 Participant data, including all chat and debrief answers, is kept in a separate private repository and is never published raw. The code, the rules, the analysis script and the source of this paper are public at https://github.com/poro/HybridGame.
 
-The platform was written with Claude Code (Claude Opus 5.5), with the author directing the project, designing the studies and reviewing every result. The text of this paper and the slide deck were also drafted with Claude (Opus 5.5) in Claude Code, from the game logs and analysis; the author directed and reviewed them and is responsible for their content. The AI players are Claude models called through the Anthropic API.
+The platform, the text of this paper and the slide deck were drafted and developed between the author and Claude Code (Claude Opus 5.5), from the game logs and analysis. The author designed the studies and is responsible for the content. The AI players are Claude models called through the Anthropic API.
 
 ## References
 

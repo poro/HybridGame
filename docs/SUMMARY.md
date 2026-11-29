@@ -100,4 +100,4 @@ The [white paper](whitepaper/WHITEPAPER.md) places the study in context with 28 
 
 All games so far are AI-only, Claude-only, blind and exploratory. Comparisons use 16 cliffs, and the wording split test 6 games per cell. All-clears and questions are keyword counts. The controls explain about half of Haiku's teammate effect; the rest is open. One practice game by the researcher is the only human data.
 
-This page was drafted with Claude in Claude Code from the white paper; the author directed and reviewed it.
+This page was drafted and developed between Mark Ollila and Claude Code, from the white paper.
